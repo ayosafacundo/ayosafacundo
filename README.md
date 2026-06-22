@@ -6,12 +6,12 @@ I am a **Software Developer** focused on high-performance backends, secure deskt
 
 ### 🛠️ My Tech Stack
 
-| Category | Technologies |
+| Category | Technologies (More to less experience) |
 | :--- | :--- |
-| **Languages** | `Go`, `Python 3`, `Rust`, `TypeScript`, `Java`, `JavaScript`, `C`  |
-| **Frameworks & Web/Desktop** | `Wails`, `React.js`, `Node.js`, `Redux`, `Tailwind CSS`, `Vite`  |
-| **Databases** | `MySQL`, `PostgreSQL`, `MongoDB`, `Redis`, `MinIO`  |
-| **DevOps & Infrastructure** | `Docker (Compose)`, `CI/CD (Jenkins)`, `Proxmox`, `LXC`, `Shell Scripting (Bash)`  |
+| **Languages** | `TypeScript`, `JavaScript`, `Go`, `Python 3`,  `Java`, `Rust`, `C` |
+| **Frameworks & Web/Desktop** | `React.js`, `Node.js`, `Vite`, `Tailwind CSS`, `Redux`, `Wails`    |
+| **Databases** | `PostgreSQL`, `Redis`, `MinIO`, `MongoDB`, `MySQL`  |
+| **DevOps & Infrastructure** | `Proxmox`, `LXC`, `Docker (Compose)`, `CI/CD (Github Actions)`, `Shell Scripting (Bash)`  |
 
 ---
 
